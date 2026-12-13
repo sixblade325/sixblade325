@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hello,
 
 ## Who I Am
 I'm **stoneHeart**, a CS student at USTC.
