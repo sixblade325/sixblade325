@@ -7,9 +7,11 @@ I'm **stoneHeart**, a CS student at USTC.
 I'm studying at USTC and trying using powerful AI tools to build something interesting.
 
 ## More About Me
-I used to be an OIer in China. It's a pity that since I started using Codex I've never took part in progamming contest anymore.I left so much good memory there. Here is my [Codeforces profile](https://codeforces.com/profile/stone_heart).  
-I also have a great interest in literture and I'm trying to write something too.  
-I have great interest in processor design.
+I used to be an OIer in China. Sadly, I haven't participated in a programming contest since I started using Codex. I still cherish the many fond memories of those days. Here is my [Codeforces profile](https://codeforces.com/profile/stone_heart).  
+I'm fascinated by processor design.  
+I believe that **less is more**, and that design is an art of abstraction and elegance.  
+My favorite color is green.  
+I also have a deep appreciation for literature, and I've been trying my hand at writing.
 
 ## Final Notes
 This part was called The Words in the Final before, but ChatGPT told me that's Chinglish, so I changed.  
