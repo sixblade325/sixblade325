@@ -4,8 +4,7 @@
 I'm **stoneHeart**, a CS student at USTC.
 
 ## What I Am Doing
-I'm studying at USTC, doing my homework and trying to do something with AI agents in my free time.    
-As you see, AI is so impressive and it may replace many developers soon, now my major is dangerous. So I'm trying vibe-coding now.
+I'm studying at USTC and trying using powerful AI tools to build something interesting.
 
 ## More About Me
 I used to be an OIer in China. It's a pity that since I started using Codex I've never took part in progamming contest anymore.I left so much good memory there. Here is my [Codeforces profile](https://codeforces.com/profile/stone_heart).  
